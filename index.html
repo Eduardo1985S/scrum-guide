@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Guia completo de Scrum: aprenda os fundamentos, prepare-se para certificações PSM e PSPO, e teste seus conhecimentos com simulados." />
+  <title>ScrumMaster Pro — Guia, Certificação & Simulado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">⟳</span>
+        <span class="logo-text">ScrumMaster<span class="logo-pro">Pro</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Início</a></li>
+        <li><a href="#guia" class="nav-link" data-section="guia">Guia Scrum</a></li>
+        <li><a href="#certificacao" class="nav-link" data-section="certificacao">Certificação</a></li>
+        <li><a href="#simulado" class="nav-link" data-section="simulado">Simulado</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🏆 Guia Completo de Scrum</div>
+      <h1 class="hero-title">Domine o <span class="gradient-text">Scrum</span> do zero à certificação</h1>
+      <p class="hero-sub">Guia de referência, preparatório para PSM I & PSPO I e simulados com questões no estilo das provas oficiais da Scrum.org.</p>
+      <div class="hero-cta">
+        <a href="#guia" class="btn btn-primary" id="btn-guia-start">Começar o Guia</a>
+        <a href="#simulado" class="btn btn-outline" id="btn-simulado-start">Ir para o Simulado</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num">13</span><span class="stat-label">Tópicos</span></div>
+        <div class="stat-item"><span class="stat-num">40+</span><span class="stat-label">Questões</span></div>
+        <div class="stat-item"><span class="stat-num">3</span><span class="stat-label">Níveis PSM</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="sprint-board">
+        <div class="board-header">Sprint Board</div>
+        <div class="board-cols">
+          <div class="board-col">
+            <div class="col-title todo">To Do</div>
+            <div class="card-item">User Story #1</div>
+            <div class="card-item">User Story #2</div>
+          </div>
+          <div class="board-col">
+            <div class="col-title progress">In Progress</div>
+            <div class="card-item active">User Story #3</div>
+          </div>
+          <div class="board-col">
+            <div class="col-title done">Done ✓</div>
+            <div class="card-item done-card">User Story #4</div>
+            <div class="card-item done-card">User Story #5</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GUIA ===== -->
+  <section id="guia" class="section guide-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📘 Guia de Referência</span>
+        <h2 class="section-title">O Guia Scrum Completo</h2>
+        <p class="section-sub">Tudo que você precisa saber sobre o framework Scrum, baseado no Scrum Guide 2020.</p>
+      </div>
+
+      <div class="guide-layout">
+        <!-- Sidebar TOC -->
+        <aside class="guide-sidebar" id="guideSidebar">
+          <div class="sidebar-title">Conteúdo</div>
+          <ul class="toc-list" id="tocList">
+            <li><a href="#" class="toc-link active" data-topic="intro">1. O que é Scrum?</a></li>
+            <li><a href="#" class="toc-link" data-topic="values">2. Valores Scrum</a></li>
+            <li><a href="#" class="toc-link" data-topic="team">3. Time Scrum</a></li>
+            <li><a href="#" class="toc-link" data-topic="events">4. Eventos Scrum</a></li>
+            <li><a href="#" class="toc-link" data-topic="artifacts">5. Artefatos</a></li>
+            <li><a href="#" class="toc-link" data-topic="commitments">6. Compromissos</a></li>
+            <li><a href="#" class="toc-link" data-topic="pillars">7. Pilares Empíricos</a></li>
+            <li><a href="#" class="toc-link" data-topic="sprint">8. A Sprint</a></li>
+            <li><a href="#" class="toc-link" data-topic="planning">9. Sprint Planning</a></li>
+            <li><a href="#" class="toc-link" data-topic="daily">10. Daily Scrum</a></li>
+            <li><a href="#" class="toc-link" data-topic="review">11. Sprint Review</a></li>
+            <li><a href="#" class="toc-link" data-topic="retro">12. Retrospectiva</a></li>
+            <li><a href="#" class="toc-link" data-topic="definition">13. Definition of Done</a></li>
+          </ul>
+        </aside>
+
+        <!-- Guide Content -->
+        <main class="guide-content" id="guideContent">
+          <!-- Topics rendered by JS -->
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICAÇÃO ===== -->
+  <section id="certificacao" class="section cert-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🎓 Preparatório</span>
+        <h2 class="section-title">Guia de Certificação Scrum</h2>
+        <p class="section-sub">Entenda os caminhos, formatos e estratégias para conquistar sua certificação.</p>
+      </div>
+
+      <div class="cert-cards-grid">
+        <div class="cert-card psm1">
+          <div class="cert-badge">PSM I</div>
+          <h3>Professional Scrum Master I</h3>
+          <ul class="cert-details">
+            <li>⏱ 60 minutos</li>
+            <li>📋 80 questões</li>
+            <li>✅ Aprovação: 85%</li>
+            <li>🌐 Inglês (online)</li>
+            <li>💰 ~$200 USD</li>
+          </ul>
+          <div class="cert-bar-wrap">
+            <span class="cert-bar-label">Dificuldade</span>
+            <div class="cert-bar"><div class="cert-bar-fill psm1-bar"></div></div>
+          </div>
+          <p class="cert-tip">💡 Foco: Scrum Guide, papéis, eventos, artefatos e teoria ágil.</p>
+        </div>
+
+        <div class="cert-card psm2">
+          <div class="cert-badge">PSM II</div>
+          <h3>Professional Scrum Master II</h3>
+          <ul class="cert-details">
+            <li>⏱ 90 minutos</li>
+            <li>📋 30 questões</li>
+            <li>✅ Aprovação: 85%</li>
+            <li>🌐 Inglês (online)</li>
+            <li>💰 ~$250 USD</li>
+          </ul>
+          <div class="cert-bar-wrap">
+            <span class="cert-bar-label">Dificuldade</span>
+            <div class="cert-bar"><div class="cert-bar-fill psm2-bar"></div></div>
+          </div>
+          <p class="cert-tip">💡 Foco: Cenários reais, coaching, remoção de impedimentos.</p>
+        </div>
+
+        <div class="cert-card pspo1">
+          <div class="cert-badge">PSPO I</div>
+          <h3>Professional Scrum Product Owner I</h3>
+          <ul class="cert-details">
+            <li>⏱ 60 minutos</li>
+            <li>📋 80 questões</li>
+            <li>✅ Aprovação: 85%</li>
+            <li>🌐 Inglês (online)</li>
+            <li>💰 ~$200 USD</li>
+          </ul>
+          <div class="cert-bar-wrap">
+            <span class="cert-bar-label">Dificuldade</span>
+            <div class="cert-bar"><div class="cert-bar-fill pspo1-bar"></div></div>
+          </div>
+          <p class="cert-tip">💡 Foco: Product Backlog, valor do produto, stakeholders.</p>
+        </div>
+
+        <div class="cert-card csm">
+          <div class="cert-badge">CSM</div>
+          <h3>Certified ScrumMaster (Scrum Alliance)</h3>
+          <ul class="cert-details">
+            <li>⏱ Sem tempo fixo</li>
+            <li>📋 50 questões</li>
+            <li>✅ Aprovação: 74%</li>
+            <li>🌐 Português disponível</li>
+            <li>💰 Via treinamento</li>
+          </ul>
+          <div class="cert-bar-wrap">
+            <span class="cert-bar-label">Dificuldade</span>
+            <div class="cert-bar"><div class="cert-bar-fill csm-bar"></div></div>
+          </div>
+          <p class="cert-tip">💡 Requer treinamento presencial de 2 dias com instrutor credenciado.</p>
+        </div>
+      </div>
+
+      <!-- Dicas de estudo -->
+      <div class="study-tips">
+        <h3 class="tips-title">🎯 Estratégias de Estudo para PSM I</h3>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <div class="tip-icon">📖</div>
+            <h4>Leia o Scrum Guide</h4>
+            <p>O Scrum Guide 2020 é a fonte primária. Leia pelo menos 3 vezes, de ponta a ponta. Disponível gratuito em scrumguides.org.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon">🔁</div>
+            <h4>Open Assessments</h4>
+            <p>Pratique nos simulados gratuitos da Scrum.org (Scrum Open, Product Owner Open). Repita até atingir 100% com consistência.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon">⏱</div>
+            <h4>Simule o Tempo</h4>
+            <p>PSM I tem 80 questões em 60 min (~45 seg/questão). Pratique simulados cronometrados para desenvolver velocidade.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon">🧩</div>
+            <h4>Foque em Cenários</h4>
+            <p>As questões são situacionais. Não decore regras — entenda o "porquê" de cada prática e como aplicá-la.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon">📅</div>
+            <h4>Plano de 4 Semanas</h4>
+            <p>Semana 1: Scrum Guide | Semana 2: Aprofundar papéis/eventos | Semana 3: Simulados | Semana 4: Revisão de erros.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon">🚫</div>
+            <h4>Evite Armadilhas</h4>
+            <p>Questões que misturam Scrum com PMBOK ou processos tradicionais são comuns. Pense sempre "o que o Scrum Guide diz?"</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cronograma -->
+      <div class="timeline-section">
+        <h3 class="tips-title">📅 Plano de Estudo — 30 Dias para PSM I</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="tl-week">Semana 1</div>
+            <div class="tl-content">
+              <strong>Fundamentos</strong>
+              <p>Leia o Scrum Guide completo. Estude os 3 papéis (SM, PO, Developers). Entenda os 5 valores Scrum.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-week">Semana 2</div>
+            <div class="tl-content">
+              <strong>Eventos e Artefatos</strong>
+              <p>Mergulhe nos 5 eventos, 3 artefatos e 3 compromissos. Entenda timebox, propósito e participantes de cada evento.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-week">Semana 3</div>
+            <div class="tl-content">
+              <strong>Prática Intensa</strong>
+              <p>Resolva 50+ questões por dia nos simulados. Anote os erros e revise cada resposta incorreta no Scrum Guide.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-week">Semana 4</div>
+            <div class="tl-content">
+              <strong>Revisão e Simulados Finais</strong>
+              <p>Revise pontos fracos. Faça simulados completos de 80 questões cronometrados. Meta: acima de 90% consistentemente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SIMULADO ===== -->
+  <section id="simulado" class="section quiz-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🧪 Simulado</span>
+        <h2 class="section-title">Simulado no Estilo PSM I</h2>
+        <p class="section-sub">Questões situacionais no padrão da Scrum.org. Boa sorte!</p>
+      </div>
+
+      <!-- Quiz Config -->
+      <div class="quiz-config" id="quizConfig">
+        <div class="config-card">
+          <h3>Configurar Simulado</h3>
+          <div class="config-options">
+            <div class="config-group">
+              <label>Número de questões</label>
+              <div class="qty-options">
+                <button class="qty-btn active" data-qty="10" id="qty10">10</button>
+                <button class="qty-btn" data-qty="20" id="qty20">20</button>
+                <button class="qty-btn" data-qty="40" id="qty40">40</button>
+              </div>
+            </div>
+            <div class="config-group">
+              <label>Tema</label>
+              <select id="topicFilter" class="config-select">
+                <option value="all">Todos os temas</option>
+                <option value="roles">Papéis Scrum</option>
+                <option value="events">Eventos Scrum</option>
+                <option value="artifacts">Artefatos</option>
+                <option value="theory">Teoria Ágil</option>
+              </select>
+            </div>
+            <div class="config-group">
+              <label>Modo</label>
+              <div class="mode-options">
+                <button class="mode-btn active" data-mode="study" id="modeStudy">📚 Estudo</button>
+                <button class="mode-btn" data-mode="exam" id="modeExam">🎯 Prova</button>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-primary start-quiz-btn" id="startQuizBtn">Iniciar Simulado ▶</button>
+        </div>
+      </div>
+
+      <!-- Quiz Container -->
+      <div class="quiz-container hidden" id="quizContainer">
+        <div class="quiz-header">
+          <div class="quiz-progress-wrap">
+            <span id="questionCounter">Questão 1 de 10</span>
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+          </div>
+          <div class="quiz-timer hidden" id="quizTimer">⏱ <span id="timerDisplay">01:00</span></div>
+          <button class="btn-quit" id="quitQuizBtn">✕ Encerrar</button>
+        </div>
+
+        <div class="question-card" id="questionCard">
+          <div class="question-tag" id="questionTag">Papéis Scrum</div>
+          <p class="question-text" id="questionText"></p>
+          <ul class="options-list" id="optionsList"></ul>
+          <div class="feedback-box hidden" id="feedbackBox"></div>
+          <div class="question-nav">
+            <button class="btn btn-outline" id="prevBtn">← Anterior</button>
+            <button class="btn btn-primary" id="nextBtn">Próxima →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="quiz-results hidden" id="quizResults">
+        <div class="results-card">
+          <div class="results-emoji" id="resultsEmoji">🎉</div>
+          <h3 id="resultsTitle">Resultado do Simulado</h3>
+          <div class="score-display">
+            <div class="score-circle" id="scoreCircle">
+              <span class="score-num" id="scoreNum">0</span>
+              <span class="score-pct">%</span>
+            </div>
+          </div>
+          <div class="score-breakdown" id="scoreBreakdown"></div>
+          <div class="results-message" id="resultsMessage"></div>
+          <div class="results-actions">
+            <button class="btn btn-primary" id="retryBtn">🔄 Refazer</button>
+            <button class="btn btn-outline" id="reviewBtn">📋 Revisar Respostas</button>
+          </div>
+        </div>
+        <div class="review-section hidden" id="reviewSection"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">⟳ ScrumMaster<span>Pro</span></div>
+      <p>Baseado no <strong>Scrum Guide 2020</strong> — scrumguides.org</p>
+      <p class="footer-disclaimer">Este guia é educacional e não tem vínculo oficial com Scrum.org ou Scrum Alliance.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
