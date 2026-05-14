@@ -167,12 +167,14 @@ body {
 .cert-card.psm2::before { background: linear-gradient(90deg, var(--blue), var(--cyan)); }
 .cert-card.pspo1::before { background: linear-gradient(90deg, var(--green), var(--cyan)); }
 .cert-card.csm::before { background: linear-gradient(90deg, var(--orange), var(--red)); }
+.cert-card.sfpc::before { background: linear-gradient(90deg, #22c55e, #14b8a6); }
 .cert-card:hover { transform: translateY(-6px); }
 .cert-badge { display: inline-block; font-weight: 800; font-size: .85rem; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; }
 .psm1 .cert-badge { background: rgba(124,58,237,.2); color: var(--purple-light); }
 .psm2 .cert-badge { background: rgba(59,130,246,.2); color: #93c5fd; }
 .pspo1 .cert-badge { background: rgba(16,185,129,.2); color: #6ee7b7; }
 .csm .cert-badge { background: rgba(245,158,11,.2); color: #fcd34d; }
+.sfpc .cert-badge { background: rgba(34,197,94,.2); color: #86efac; }
 .cert-card h3 { font-size: 1rem; margin-bottom: 16px; }
 .cert-details { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
 .cert-details li { font-size: .88rem; color: var(--text-muted); }
@@ -184,6 +186,7 @@ body {
 .psm2-bar { width: 80%; background: linear-gradient(90deg, var(--blue), var(--cyan)); }
 .pspo1-bar { width: 65%; background: linear-gradient(90deg, var(--green), var(--cyan)); }
 .csm-bar { width: 45%; background: linear-gradient(90deg, var(--orange), var(--red)); }
+.sfpc-bar { width: 30%; background: linear-gradient(90deg, #22c55e, #14b8a6); }
 .cert-tip { font-size: .83rem; color: var(--text-muted); font-style: italic; }
 
 .study-tips { margin-bottom: 56px; }
